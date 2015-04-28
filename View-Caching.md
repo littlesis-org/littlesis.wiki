@@ -1,0 +1,4 @@
+## Criteria
+
+* is the user logged in?
+* is there view content that depends on user permissions? for example, a user has to have certain permissions to change the rank of a list member or remove it from the list.
