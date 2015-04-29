@@ -5,4 +5,4 @@
 
 ## Issues
 
-* symfony edits don't clear the rails cache for the relevant records
+* symfony edits don't clear the rails cache for the relevant records (for example the datatable)
