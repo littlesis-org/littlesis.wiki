@@ -43,11 +43,15 @@ From within the launched container, you'll need to run two setup scripts to gene
 ~/restart-all.sh
 ```
 
-### Addd ls.dev to your hosts file
+### Add ls.dev to your hosts file
+
+Back outside of your container run this command:
 
 ```
-echo "`boot2docker ip` ls.dev" >> /etc/hosts
+echo "`boot2docker ip` ls.dev" | sudo tee -a /etc/hosts
 ```
+
+(You can use any host name you like, like `ls.docker` or `mapthe.power`.)
 
 ### All set!
 
