@@ -1,5 +1,7 @@
 The easiest way to get LittleSis running on your own computer is using Docker.
 
+**WARNING:** If you're installing LittleSis on Mac OS X, Docker will be very slow unless you [install with docker-osx-dev instead](https://github.com/littlesis-org/littlesis/wiki/Install-with-Docker-via-docker-osx-dev).
+
 ### Checkout out the Rails and Symfony apps from Github
 
 Create a directory (named `littlesis-apps` below but you can call it anything) where your application code will live and checkout the [Rails](http://github.com/skomputer/lilsis) and [Symfony](http://github.com/littlesis-org/lilsis) apps into `rails/` and `symfony/` directories:
