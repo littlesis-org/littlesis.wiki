@@ -14,7 +14,7 @@ mkdir rails && cd rails && git clone git@github.com:skomputer/lilsis.git . && ./
 
 ### Install Boot2Docker
 
-You can download [Boot2Docker](http://boot2docker.io) for Mac, Linux, or Windows. After installing, you'll probably want to [increase the size](https://ryanfb.github.io/etc/2015/01/28/increasing_boot2docker_allocations_on_os_x.html) of your boot2docker VM to at least 30 GB, because the LittleSis Docker image contains (most of) the full database and is large. (If you have Docker images you don't want to lose, [these resizing instructions](https://docs.docker.com/articles/b2d_volume_resize/) might be more helpful).
+You can download [Boot2Docker](http://boot2docker.io) for Mac, Linux, or Windows. After installing, you might need to [increase the size](https://ryanfb.github.io/etc/2015/01/28/increasing_boot2docker_allocations_on_os_x.html) of your boot2docker VM, because the LittleSis Docker image contains (most of) the full database and is over 6 GB. (If you have Docker images you don't want to lose, [these resizing instructions](https://docs.docker.com/articles/b2d_volume_resize/) might be more helpful).
 
 Start boot2docker from your command line:
 
