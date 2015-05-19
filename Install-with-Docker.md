@@ -45,13 +45,11 @@ From within the launched container, you'll need to run two setup scripts to gene
 
 ### Add ls.dev to your hosts file
 
-Back outside of your container run this command:
+Back outside of your container run this command on :
 
 ```
 echo "`boot2docker ip` ls.dev" | sudo tee -a /etc/hosts
 ```
-
-(You can use any host name you like, like `ls.docker` or `mapthe.power`.)
 
 ### All set!
 
