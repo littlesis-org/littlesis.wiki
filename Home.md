@@ -12,3 +12,4 @@ LittleSis is a PHP 5 application built with version 1.1 of the [Symfony](http://
  
  * [Install Notes](https://github.com/littlesis-org/littlesis#install-notes)
  * [[Install with Docker]]
+ * [[Install with Docker via docker osx dev]] (recommended for Mac OS X users)
